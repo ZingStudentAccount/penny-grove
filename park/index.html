@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penny Grove Central Park</title>
+<meta name="claude:search" content="A homepage for a fictional city park, Penny Grove Central Park, built in its brand colors of dark green, chartreuse, purple and red-orange. It has a big photo hero, visit info, seasonal highlights, places to explore, a gallery exhibit, events, the park's penny origin story and a newsletter signup. Looks like a botanical garden or city park website.">
+<link rel="stylesheet" href="https://use.typekit.net/fgk7ynn.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@500;600;700&family=Figtree:wght@300;400;500;600&family=Noto+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--fern:#0F3B2A;--lime:#CFEA3A;--lav:#9479D6;--verm:#E2401F;--ink:#2A2433;--cream:#F7F3ED;
+--head:"montecatini-pro-normale","Josefin Sans",serif;--body:"niveau-grotesk",Figtree,system-ui,sans-serif;--mono:"noto-mono","Noto Sans Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--cream);color:var(--fern);font:17px/1.55 var(--body);overflow-x:clip}
+a{color:inherit}
+img{display:block;width:100%;height:auto}
+[hidden]{display:none!important}
+h1,h2{font-family:var(--head);font-weight:700;text-transform:uppercase;line-height:1.02;margin:0;letter-spacing:.01em}
+h3{font:700 22px/1.2 var(--body);margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.04em;font-size:14px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font:600 16px var(--body);text-decoration:none;border:0;cursor:pointer}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.duo{position:relative;overflow:hidden}
+.duo img{width:100%;object-fit:cover}
+.duo .tone{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}
+.duo:hover .tone,a:hover .duo .tone,a:focus-visible .duo .tone{opacity:1}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.util{background:var(--ink);color:var(--cream)}
+.util .wrap{display:flex;justify-content:space-between;gap:16px;padding-block:9px;flex-wrap:wrap}
+.util a{text-decoration:none}
+.top{background:var(--fern);color:var(--cream);position:sticky;top:0;z-index:10}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
+.top .logo img{height:46px;width:auto}
+.top nav{display:flex;gap:26px;margin-left:auto;font-weight:500}
+.top nav a{text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}
+.top nav a:hover{border-color:var(--lime)}
+.top .btn{background:var(--lime);color:var(--fern)}
+.menu{display:none;background:none;border:2px solid var(--cream);color:var(--cream);font:600 15px var(--body);min-height:44px;padding:0 14px;margin-left:auto;cursor:pointer}
+@media(max-width:980px){.top nav{display:none}.menu{display:block}.top .btn{display:none}
+.top.open nav{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:100%;background:var(--fern);padding:12px 24px 24px;gap:6px}}
+@media(max-width:480px){.top .logo img{height:36px}}
+</style>
+<div class="util mono"><div class="wrap"><span>Park open daily 5 AM to midnight</span><span>Glasshouse 9 to 5 · Free first Tuesdays</span></div></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Penny Grove Central Park home"><img src="../img/logo-primary-cream.png" alt="Penny Grove Central Park"></a>
+    <nav id="nav">
+      <a href="#visit">Visit</a><a href="#explore">Explore</a><a href="#glasshouse">The Glasshouse</a><a href="#events">Events</a><a href="#story">Our story</a>
+    </nav>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <a class="btn" href="#visit">Get tickets</a>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;background:var(--fern)}
+.hero img{height:min(78vh,760px);object-fit:cover}
+.hero .card{position:absolute;left:0;bottom:0;background:var(--fern);color:var(--cream);padding:40px 44px 44px;max-width:640px}
+.hero h1{font-size:clamp(40px,6.2vw,84px);color:var(--lime)}
+.hero p{margin:18px 0 26px;font-size:19px;font-weight:300;max-width:30em}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.hero .b1{background:var(--lime);color:var(--fern)}
+.hero .b2{background:transparent;color:var(--cream);box-shadow:inset 0 0 0 2px var(--cream)}
+@media(max-width:720px){.hero img{height:52vh}.hero .card{position:static;max-width:none;padding:28px 24px 34px}}
+</style>
+<section class="hero">
+  <img src="../img/p-glasshouse-aerial.jpg" alt="The Penny Glasshouse among redwoods and gardens">
+  <div class="card">
+    <h1>The wild heart of the city</h1>
+    <p>500 acres of gardens, woods and water to get a little lost in.</p>
+    <div class="acts"><a class="btn b1" href="#visit">Plan your visit</a><a class="btn b2" href="#events">What's on</a></div>
+  </div>
+</section>
+
+<style>
+.visit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.visit>div{padding:34px 28px 38px}
+.visit h3{font-size:26px;margin:8px 0 10px}
+.visit p{margin:0}
+@media(max-width:900px){.visit{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.visit{grid-template-columns:1fr}}
+</style>
+<section class="visit" id="visit">
+  <div style="background:var(--lime)"><span class="mono">Hours</span><h3>Open daily</h3><p>The park is open 5 AM to midnight. The Glasshouse is open 9 to 5.</p></div>
+  <div style="background:var(--cream)"><span class="mono">Tickets</span><h3>Park entry is free</h3><p class="mono" style="font-size:15px;margin-top:4px">Glasshouse · Adult $8<br>Kids under 12 free</p></div>
+  <div style="background:var(--lav);color:var(--ink)"><span class="mono">Every month</span><h3>Free first Tuesdays</h3><p>The Glasshouse and both galleries are free on the first Tuesday of the month.</p></div>
+  <div style="background:var(--verm);color:var(--cream)"><span class="mono">Getting here</span><h3>Take the bus</h3><p>Stops at the Main Gate and the Glasshouse. Parking is at the Main Gate.</p></div>
+</section>
+
+<style>
+.sec{padding:88px 0}
+.sec h2{font-size:clamp(34px,4.6vw,56px)}
+.sec .lede{max-width:34em;margin:14px 0 40px;font-size:19px;font-weight:300}
+.seasons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.seasons figure{margin:0}
+.seasons .sl{display:block;text-decoration:none;color:inherit}
+.seasons .sl:hover h3{text-decoration:underline}
+.seasons .duo img{aspect-ratio:4/5}
+.seasons figcaption{padding-top:14px}
+.seasons h3{margin:6px 0 6px}
+.seasons p{margin:0;font-size:16px;font-weight:300}
+@media(max-width:900px){.seasons{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec">
+  <div class="wrap">
+    <h2>Something new every season</h2>
+    <p class="lede">From the first magnolias of winter to the monarchs in fall.</p>
+    <div class="seasons">
+      <figure><a class="sl" href="season.html#magnolias"><div class="duo"><img src="../img/p-magnolia.jpg" alt="Saucer magnolia blooms"></div><figcaption><span class="mono">Jan to Mar</span><h3>Magnolia Walk in bloom</h3><p>Saucer magnolias flower on bare branches along Magnolia Walk, before a single leaf appears.</p></figcaption></a></figure>
+      <figure><a class="sl" href="season.html#poppies"><div class="duo"><img src="../img/p-poppy-close.jpg" alt="California poppies"></div><figcaption><span class="mono">Mar to Jun</span><h3>Go orange</h3><p>California poppies cover the hill at the Poppy Field. They close on foggy days, so come when the sun is out.</p></figcaption></a></figure>
+      <figure><a class="sl" href="season.html#summer-nights"><div class="duo"><img src="../img/p-concert.jpg" alt="Summer Nights concert at the amphitheater"></div><figcaption><span class="mono">Jun to Sep</span><h3>Summer Nights</h3><p>Free concerts Friday and Saturday nights at the Rosalind Ashby Amphitheater. Bring a blanket.</p></figcaption></a></figure>
+      <figure><a class="sl" href="season.html#monarchs"><div class="duo"><img src="../img/p-monarch.jpg" alt="Monarch butterfly on flowers"></div><figcaption><span class="mono">Every fall</span><h3>Count the monarchs</h3><p>Monarchs stop in the Ada Lowell Butterfly Garden on their way south. Help us count them.</p></figcaption></a></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.explore{background:var(--fern);color:var(--cream)}
+.explore h2{color:var(--lime)}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--fern)}
+.place{position:relative;display:block;text-decoration:none;color:var(--cream);overflow:hidden}
+.place .duo img{aspect-ratio:4/3}
+.place>div:last-child{padding:18px 4px 30px}
+.place:hover h3{text-decoration:underline}
+.place h3{font-size:26px}
+.place p{margin:6px 0 0;font-weight:300}
+@media(max-width:900px){.places{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.places{grid-template-columns:1fr}}
+</style>
+<section class="sec explore" id="explore">
+  <div class="wrap">
+    <h2>A day's worth of places</h2>
+    <p class="lede">The Glasshouse, the redwood grove, the lake and the gardens, all in one park.</p>
+    <div class="places" id="places"></div>
+  </div>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--lav);color:var(--ink)}
+.gal img{height:100%;object-fit:cover;min-height:420px}
+.gal .txt{padding:64px 56px;align-self:center}
+.gal h2{font-size:clamp(44px,6vw,80px)}
+.gal .big{font-family:var(--head);text-transform:uppercase;font-size:clamp(22px,2.4vw,30px);margin:14px 0 18px;line-height:1.1}
+.gal p{max-width:30em;margin:0 0 26px}
+.gal .btn{background:var(--ink);color:var(--cream)}
+@media(max-width:800px){.gal{grid-template-columns:1fr}.gal img{min-height:0;aspect-ratio:4/3}.gal .txt{padding:40px 24px 48px}}
+</style>
+<section class="gal" id="glasshouse">
+  <img src="../img/p-livingsound.jpg" alt="Hands touching a calathea leaf wired to a small synthesizer">
+  <div class="txt">
+    <span class="mono">Now in the Glasshouse Gallery · Jan 15 to May 31</span>
+    <h2 style="margin-top:12px">Living Sound</h2>
+    <div class="big">Touch a leaf, hear it play</div>
+    <p>Live plants, wired for music.</p>
+    <a class="btn" href="place.html#living-sound">Get tickets</a>
+  </div>
+</section>
+
+<style>
+.events{background:var(--ink);color:var(--cream)}
+.events h2{color:var(--lime)}
+.ev{list-style:none;margin:0;padding:0;border-top:1px solid rgba(247,243,237,.25)}
+.ev li{display:grid;grid-template-columns:220px minmax(0,1fr) auto;gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid rgba(247,243,237,.25)}
+.ev h3{font-size:26px}
+.ev p{margin:4px 0 0;font-weight:300}
+.ev .tag{padding:6px 12px;font-family:var(--mono);font-size:13px;text-transform:uppercase}
+@media(max-width:760px){.ev li{grid-template-columns:1fr;gap:6px}.ev .tag{justify-self:start}}
+</style>
+<section class="sec events" id="events">
+  <div class="wrap">
+    <h2>What's on</h2>
+    <p class="lede">Concerts, blooms and a few visitors with wings.</p>
+    <ul class="ev" id="ev"></ul>
+  </div>
+</section>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.story .txt{padding:88px 56px;align-self:center}
+.story h2{font-size:clamp(34px,4.4vw,54px)}
+.story p{font-size:19px;font-weight:300;max-width:28em}
+.story .est{display:flex;gap:2px;margin-top:30px}
+.story .est div{padding:20px 24px}
+.story .est b{display:block;font-family:var(--head);font-size:44px;font-weight:600;line-height:1}
+.story img{height:100%;object-fit:cover}
+@media(max-width:800px){.story{grid-template-columns:1fr}.story .txt{padding:56px 24px}.story img{aspect-ratio:4/3}}
+</style>
+<section class="story" id="story">
+  <div class="txt">
+    <span class="mono">Our story</span>
+    <h2 style="margin-top:12px">It started with a jar of pennies</h2>
+    <p>In 1891, schoolchildren and dock workers raised the money for a glass conservatory, one penny at a time. The pennies left over planted a grove of redwoods, and the park grew up around both.</p>
+    <p>The jars are still here. See them in the Coin Jar Gallery, inside the Glasshouse.</p>
+    <div class="est">
+      <div style="background:var(--lime)"><span class="mono">Est.</span><b>1891</b></div>
+      <div style="background:var(--fern);color:var(--cream)"><span class="mono">Acres</span><b>500</b></div>
+    </div>
+  </div>
+  <img src="../img/glasshouse.jpg" alt="Visitors outside the Penny Glasshouse">
+</section>
+
+<style>
+.join{background:var(--verm);color:var(--cream);padding:80px 0}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.join h2{font-size:clamp(38px,5vw,64px)}
+.join form{display:flex;gap:10px;flex-wrap:wrap}
+.join input{flex:1 1 240px;min-height:52px;padding:0 16px;font:16px var(--body);border:0;background:var(--cream);color:var(--fern)}
+.join .btn{background:var(--fern);color:var(--cream);min-height:52px}
+.join small{display:block;margin-top:12px;font-size:15px}
+@media(max-width:800px){.join .wrap{grid-template-columns:1fr}}
+</style>
+<section class="join">
+  <div class="wrap">
+    <h2>Meet me at Penny Grove</h2>
+    <div>
+      <p style="margin:0 0 16px;font-size:19px;font-weight:300">Get a short note when the poppies open, the titan arum blooms or the monarchs come back.</p>
+      <form id="news"><label class="sr" for="email" style="position:absolute;left:-9999px">Email</label><input id="email" type="email" required placeholder="Your email"><button class="btn" type="submit">Sign up</button></form>
+      <small id="thanks" hidden>Thanks. See you in the park.</small>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--fern);color:var(--cream);padding:64px 0 40px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:32px}
+.foot img{width:190px}
+.foot h4{margin:0 0 12px;font:600 15px var(--body);color:var(--lime)}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot ul a{text-decoration:none}
+.foot ul a:hover{text-decoration:underline}
+.foot .legal{grid-column:1/-1;border-top:1px solid rgba(247,243,237,.25);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+@media(max-width:800px){.foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<footer class="foot">
+  <div class="wrap">
+    <div><img src="../img/logo-stacked-cream.png" alt="Penny Grove Central Park"><p class="mono" style="margin-top:22px">pennygrovepark.org</p></div>
+    <div><h4>Visit</h4><ul><li><a href="#visit">Hours and tickets</a></li><li><a href="#visit">Getting here</a></li><li><a href="#">Accessibility</a></li></ul></div>
+    <div><h4>Explore</h4><ul><li><a href="#glasshouse">The Glasshouse</a></li><li><a href="#explore">Redwood Walk</a></li><li><a href="#explore">Butterfly Garden</a></li><li><a href="#events">Events</a></li></ul></div>
+    <div><h4>About</h4><ul><li><a href="#story">Our story</a></li><li><a href="#">Volunteer</a></li><li><a href="#">Donate a penny</a></li></ul></div>
+    <div class="legal"><span>Penny Grove Central Park · Est. 1891</span><a href="../index.html">A student project by Zing Johnson · Brand &amp; Ad Design, Fall 2026 · See the project ↗</a></div>
+  </div>
+</footer>
+
+<script>
+{
+const slugs=['glasshouse','redwood-walk','butterfly-garden','coin-jar-gallery','the-lake','poppy-field'];
+const places=[
+ ['p-glasshouse-inside.jpg','The Penny Glasshouse','Palms, orchids and a koi pond under the glass, plus a titan arum that blooms every few years'],
+ ['p-redwood.jpg','Redwood Walk','Trails through the grove the pennies planted'],
+ ['p-butterflies.jpg','Ada Lowell Butterfly Garden','Planted for the butterflies of the Pacific coast. Walk slowly'],
+ ['coinjars.jpg','Coin Jar Gallery','The original penny jars and the ledgers that came with them'],
+ ['p-lake.jpg','The Lake','Paddle boats, ducks and the boathouse'],
+ ['p-poppy-hill.jpg','Poppy Field','A whole hillside of orange, March to June']
+];
+document.getElementById('places').innerHTML=places.map(([i,t,d],k)=>`<a class="place" href="place.html#${slugs[k]}"><div class="duo"><img src="../img/${i}" alt="${t}"></div><div><h3>${t}</h3><p>${d}</p></div></a>`).join('');
+document.querySelectorAll('.duo').forEach(d=>{const a=d.querySelector('img'),b=a.cloneNode();b.alt='';b.setAttribute('aria-hidden','true');b.className='tone';b.src=a.getAttribute('src').replace('/img/','/img/duo/');d.append(b)});
+const ev=[
+ ['Fri + Sat, Jun to Sep','Summer Nights','Free concerts at the Rosalind Ashby Amphitheater. Bring a blanket','Free','var(--lime)','var(--fern)'],
+ ['Jan 15 to May 31','Living Sound','Live plants, wired for music, in the Glasshouse Gallery','Glasshouse ticket','var(--lav)','var(--ink)'],
+ ['Mar to Jun','Go orange','The Poppy Field in bloom. Petals fold shut on gray, foggy days','Free','var(--verm)','var(--cream)'],
+ ['First Tuesdays','Free Glasshouse day','The conservatory and both galleries, no ticket needed','Free','var(--lime)','var(--fern)']
+];
+document.getElementById('ev').innerHTML=ev.map(([d,t,x,tag,bg,fg])=>`<li><span class="mono">${d}</span><div><h3>${t}</h3><p>${x}</p></div><span class="tag" style="background:${bg};color:${fg}">${tag}</span></li>`).join('');
+const top=document.querySelector('.top'),m=document.getElementById('menu');
+m.addEventListener('click',()=>{const o=top.classList.toggle('open');m.setAttribute('aria-expanded',o)});
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>{top.classList.remove('open');m.setAttribute('aria-expanded',false)}));
+document.getElementById('news').addEventListener('submit',e=>{e.preventDefault();e.target.hidden=true;document.getElementById('thanks').hidden=false});
+}
+</script>
+</body>
+</html>

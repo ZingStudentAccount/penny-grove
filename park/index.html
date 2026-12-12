@@ -282,6 +282,13 @@ document.getElementById('ev').innerHTML=ev.map(([d,t,x,tag,bg,fg,u])=>`<li><a hr
 const top=document.querySelector('.top'),m=document.getElementById('menu');
 m.addEventListener('click',()=>{const o=top.classList.toggle('open');m.setAttribute('aria-expanded',o)});
 document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>{top.classList.remove('open');m.setAttribute('aria-expanded',false)}));
+
+try{history.scrollRestoration='manual'}catch(e){}
+const SK='pg-scroll:'+location.pathname;
+addEventListener('pagehide',()=>{try{sessionStorage.setItem(SK,String(scrollY))}catch(e){}});
+let back=false;try{const nv=performance.getEntriesByType('navigation')[0];back=nv&&nv.type==='back_forward'}catch(e){}
+if(back){let y=0;try{y=+sessionStorage.getItem(SK)||0}catch(e){}
+ if(y){const go=()=>scrollTo({top:y,behavior:'instant'});go();addEventListener('load',go);if(document.fonts)document.fonts.ready.then(go)}}
 document.getElementById('news').addEventListener('submit',e=>{e.preventDefault();e.target.hidden=true;document.getElementById('thanks').hidden=false});
 }
 </script>
